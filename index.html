@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Marcos André (@kikoloco02) | Atleta Profissional • Camisa 10</title>
+  <meta name="description" content="Bio oficial de Marcos André (Kiko / @kikoloco02), Jogador de Futebol Profissional — Campo, Fut7, Futsal e Várzea. Parcerias, patrocínios, jogos, X1 e redes oficiais." />
+  <meta name="theme-color" content="#090C10" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="author" content="Marcos André (@kikoloco02)" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Marcos André (@kikoloco02) | Atleta Profissional • Camisa 10" />
+  <meta property="og:description" content="Jogador de Futebol Profissional • Profissional, Fut7, Futsal e Várzea. Foco, Trabalho e Evolução. Parcerias, jogos e redes oficiais." />
+  <meta property="og:image" content="https://i.postimg.cc/d30LKbPV/logo.jpg" />
+  <meta property="og:image:alt" content="Marcos André (@kikoloco02) — Camisa 10" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marcos André (@kikoloco02) | Atleta Profissional • Camisa 10" />
+  <meta name="twitter:description" content="Jogador de Futebol Profissional • Campo, Fut7, Futsal e Várzea. Parcerias, patrocínios e redes oficiais." />
+  <meta name="twitter:image" content="https://i.postimg.cc/d30LKbPV/logo.jpg" />
+
+  <!-- Favicon SVG inline (Escudo Camisa 10) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090C10'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23F5B800' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-style='italic' font-size='30' fill='%23F5B800'%3E10%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Barlow Condensed (Athletic Impact) + Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            stadium: '#090C10',
+            surface: '#11161D',
+            surfaceHover: '#161D27',
+            gold: {
+              DEFAULT: '#F5B800',
+              deep: '#EAB308',
+              light: '#FDE047'
+            },
+            turf: {
+              DEFAULT: '#10B981',
+              bright: '#22C55E'
+            }
+          },
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Lightweight QR Code Generator via CDN (~18KB) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+
+  <style>
+    :root {
+      --bg-stadium: #090C10;
+      --bg-surface: #11161D;
+      --gold-primary: #F5B800;
+      --gold-deep: #EAB308;
+      --turf-primary: #10B981;
+      --turf-bright: #22C55E;
+      --ease-athletic: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      background-color: var(--bg-stadium);
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      max-width: 100%;
+      overscroll-behavior-y: none;
+    }
+
+    /* Safe Area Wrapper for iPhone Notch & Android Navigation Bar */
+    .safe-viewport {
+      padding-top: max(1rem, env(safe-area-inset-top));
+      padding-bottom: max(2.25rem, env(safe-area-inset-bottom));
+      padding-left: max(1rem, env(safe-area-inset-left));
+      padding-right: max(1rem, env(safe-area-inset-right));
+    }
+
+    /* Stadium Floodlight Atmosphere */
+    .stadium-backdrop {
+      background-color: #090C10;
+      background-image:
+        radial-gradient(ellipse 80% 45% at 12% -6%, rgba(245, 184, 0, 0.16) 0%, rgba(245, 184, 0, 0) 64%),
+        radial-gradient(ellipse 80% 45% at 88% -6%, rgba(16, 185, 129, 0.16) 0%, rgba(16, 185, 129, 0) 64%),
+        radial-gradient(ellipse 65% 32% at 50% 0%, rgba(255, 255, 255, 0.06) 0%, rgba(9, 12, 16, 0) 70%),
+        linear-gradient(180deg, #090C10 0%, #0C1118 52%, #070A0E 100%);
+    }
+
+    /* Subtle Diagonal Stadium Mowing Stripes */
+    .turf-stripes {
+      background-image: repeating-linear-gradient(
+        -28deg,
+        rgba(255, 255, 255, 0.013) 0px,
+        rgba(255, 255, 255, 0.013) 48px,
+        transparent 48px,
+        transparent 96px
+      );
+    }
+
+    /* Dark Sports Glassmorphism Surface with Top Specular Rim */
+    .glass-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.055) 0%, rgba(255, 255, 255, 0.025) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.12),
+        0 10px 28px rgba(0, 0, 0, 0.36);
+    }
+
+    .glass-card-hover {
+      transition:
+        transform 180ms var(--ease-athletic),
+        border-color 180ms ease,
+        background-color 180ms ease,
+        box-shadow 180ms ease;
+    }
+
+    @media (hover: hover) {
+      .glass-card-hover:hover {
+        transform: translate3d(0, -3px, 0);
+      }
+    }
+
+    .glass-card-hover:active {
+      transform: translate3d(0, 0, 0) scale(0.97);
+    }
+
+    /* Stadium Dual Spotlight Beams behind Profile Photo */
+    .hero-spotlight {
+      background:
+        radial-gradient(ellipse 68% 60% at 32% 45%, rgba(245, 184, 0, 0.24) 0%, rgba(245, 184, 0, 0) 70%),
+        radial-gradient(ellipse 68% 60% at 68% 45%, rgba(16, 185, 129, 0.22) 0%, rgba(16, 185, 129, 0) 70%);
+      filter: blur(18px);
+      pointer-events: none;
+    }
+
+    /* Scroll Reveal & Stagger Entrance (Compositor-Only 60fps) */
+    .reveal-item {
+      opacity: 0;
+      transform: translate3d(0, 20px, 0);
+      transition:
+        opacity 560ms var(--ease-athletic),
+        transform 560ms var(--ease-athletic);
+      transition-delay: var(--delay, 0ms);
+      will-change: transform, opacity;
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Floating Background Footballs (Ultra-Light 60fps) */
+    @keyframes floatBallA {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50% { transform: translate3d(14px, -24px, 0) rotate(180deg); }
+    }
+
+    @keyframes floatBallB {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50% { transform: translate3d(-16px, 22px, 0) rotate(-180deg); }
+    }
+
+    @keyframes floatBallC {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      50% { transform: translate3d(10px, 18px, 0) rotate(140deg); }
+    }
+
+    .bg-ball-a {
+      animation: floatBallA 19s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .bg-ball-b {
+      animation: floatBallB 23s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .bg-ball-c {
+      animation: floatBallC 26s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    /* Rotating Conic Avatar Halo */
+    @keyframes spinSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .avatar-ring-spin {
+      background: conic-gradient(
+        from 0deg,
+        #F5B800 0deg,
+        #FDE047 65deg,
+        rgba(245, 184, 0, 0.14) 140deg,
+        #10B981 215deg,
+        #22C55E 270deg,
+        rgba(16, 185, 129, 0.14) 320deg,
+        #F5B800 360deg
+      );
+      animation: spinSlow 7s linear infinite;
+      will-change: transform;
+    }
+
+    /* Avatar Outer Glow Pulse */
+    @keyframes glowPulse {
+      0%, 100% {
+        opacity: 0.48;
+        transform: scale(0.97);
+      }
+      50% {
+        opacity: 0.88;
+        transform: scale(1.05);
+      }
+    }
+
+    .avatar-glow {
+      background: radial-gradient(circle, rgba(245, 184, 0, 0.36) 0%, rgba(16, 185, 129, 0.24) 52%, transparent 74%);
+      animation: glowPulse 3.6s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+
+    /* Interactive Soccer Ball Gentle Bounce (Embaixadinha) */
+    @keyframes ballGentleBounce {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      35% { transform: translate3d(0, -6px, 0) rotate(-10deg); }
+      65% { transform: translate3d(0, 0, 0) rotate(6deg); }
+      82% { transform: translate3d(0, -2.5px, 0) rotate(-3deg); }
+    }
+
+    .ball-bounce {
+      animation: ballGentleBounce 2.6s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    /* Kick-up animation triggered on tap */
+    @keyframes ballKickPop {
+      0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+      35% { transform: translate3d(0, -14px, 0) scale(1.22) rotate(140deg); }
+      100% { transform: translate3d(0, 0, 0) scale(1) rotate(360deg); }
+    }
+
+    .ball-kicked {
+      animation: ballKickPop 460ms var(--ease-athletic) !important;
+    }
+
+    /* Subtle Trophy Micro-Sway on Gold Primary CTA */
+    @keyframes trophySway {
+      0%, 100% { transform: rotate(0deg) scale(1); }
+      20% { transform: rotate(-8deg) scale(1.05); }
+      40% { transform: rotate(7deg) scale(1.05); }
+      55% { transform: rotate(-4deg) scale(1.02); }
+      70% { transform: rotate(0deg) scale(1); }
+    }
+
+    .trophy-sway {
+      animation: trophySway 3.4s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    /* Metallic Shimmer Sweep (60fps transform only) */
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-150%) skewX(-22deg); }
+      45%, 100% { transform: translateX(270%) skewX(-22deg); }
+    }
+
+    .shimmer-surface {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .shimmer-surface::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 46%;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.48) 50%,
+        transparent 100%
+      );
+      transform: translateX(-150%) skewX(-22deg);
+      animation: shimmerSweep 3.4s var(--ease-athletic) infinite;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .shimmer-badge::after {
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(245, 184, 0, 0.34) 50%,
+        transparent 100%
+      );
+      animation-duration: 4.5s;
+      animation-delay: 1s;
+    }
+
+    /* Tap Spark / Mini-Ball Burst Particles (Pure Transform + Opacity) */
+    @keyframes sparkRise {
+      0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(0.5) rotate(0deg);
+      }
+      70% {
+        opacity: 0.95;
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(var(--tx, 0px), var(--ty, -64px), 0) scale(var(--sc, 1.1)) rotate(var(--rot, 160deg));
+      }
+    }
+
+    .tap-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 80;
+      will-change: transform, opacity;
+      animation: sparkRise var(--dur, 680ms) var(--ease-athletic) forwards;
+    }
+
+    /* Global Click-Anywhere Football Kick + Golden Micro-Glow (60fps Transform + Opacity) */
+    @keyframes clickBallKick {
+      0% {
+        opacity: 0;
+        transform: translate3d(-50%, -50%, 0) scale(0.45) rotate(0deg);
+      }
+      18% {
+        opacity: 1;
+        transform: translate3d(calc(-50% + var(--bx-mid, 6px)), calc(-50% - 46px), 0) scale(1.16) rotate(calc(var(--brot, 360deg) * 0.35));
+      }
+      55% {
+        opacity: 0.95;
+        transform: translate3d(calc(-50% + var(--bx-peak, 12px)), calc(-50% - 76px), 0) scale(1.02) rotate(calc(var(--brot, 360deg) * 0.72));
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(calc(-50% + var(--bx-end, 18px)), calc(-50% - 96px), 0) scale(0.72) rotate(var(--brot, 360deg));
+      }
+    }
+
+    @keyframes clickGlowBurst {
+      0% {
+        opacity: 0.9;
+        transform: translate3d(-50%, -50%, 0) scale(0.25);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(-50%, -50%, 0) scale(1.95);
+      }
+    }
+
+    .click-ball-fx {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-size: 24px;
+      line-height: 1;
+      user-select: none;
+      -webkit-user-select: none;
+      filter: drop-shadow(0 0 10px rgba(245, 184, 0, 0.75));
+      will-change: transform, opacity;
+      animation: clickBallKick 800ms var(--ease-athletic) forwards;
+    }
+
+    .click-glow-fx {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(253, 224, 71, 0.65) 0%, rgba(245, 184, 0, 0.28) 45%, rgba(245, 184, 0, 0) 75%);
+      will-change: transform, opacity;
+      animation: clickGlowBurst 520ms var(--ease-athletic) forwards;
+    }
+
+    /* Action Card Icon & Arrow Micro-Interactions */
+    .action-card .icon-zoom {
+      transition: transform 200ms var(--ease-athletic);
+    }
+
+    @media (hover: hover) {
+      .action-card:hover .icon-zoom {
+        transform: scale(1.09);
+      }
+      .action-card:hover .arrow-shift {
+        transform: translate3d(3px, -2px, 0);
+      }
+    }
+
+    .action-card .arrow-shift {
+      transition: transform 200ms var(--ease-athletic), color 200ms ease;
+    }
+
+    /* Modal Smooth Transitions */
+    .modal-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 220ms var(--ease-athletic);
+    }
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-panel {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0) scale(0.96);
+      transition: transform 260ms var(--ease-athletic), opacity 220ms ease;
+    }
+    .modal-backdrop.is-open .modal-panel {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    /* Toast Notification */
+    .toast-banner {
+      opacity: 0;
+      transform: translate3d(-50%, 16px, 0);
+      pointer-events: none;
+      transition: transform 240ms var(--ease-athletic), opacity 220ms ease;
+      bottom: max(1.25rem, calc(env(safe-area-inset-bottom) + 0.75rem));
+    }
+    .toast-banner.is-visible {
+      opacity: 1;
+      transform: translate3d(-50%, 0, 0);
+    }
+
+    /* =========================================================================
+       MINI GAME KIKO! — ESTILOS & ANIMAÇÕES 60FPS (TRANSFORM + OPACITY ONLY)
+       ========================================================================= */
+    .pk-btn {
+      touch-action: manipulation;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    .pk-pitch {
+      background:
+        repeating-linear-gradient(
+          180deg,
+          rgba(16, 185, 129, 0.12) 0px,
+          rgba(16, 185, 129, 0.12) 22px,
+          rgba(6, 78, 59, 0.22) 22px,
+          rgba(6, 78, 59, 0.22) 44px
+        ),
+        radial-gradient(ellipse 85% 70% at 50% 15%, #115E3F 0%, #0A3825 58%, #072318 100%);
+    }
+
+    .pk-goal-net {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.18) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.18) 1px, transparent 1px);
+      background-size: 11px 11px;
+    }
+
+    @keyframes pkTargetPulse {
+      0%, 100% {
+        transform: scale(0.92);
+        opacity: 0.72;
+      }
+      50% {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+    }
+
+    .pk-target {
+      touch-action: manipulation;
+      animation: pkTargetPulse 2s ease-in-out infinite;
+      will-change: transform, opacity;
+    }
+
+    /* Goleiro esperando (balanço contínuo suave) */
+    @keyframes pkKeeperIdle {
+      0%, 100% { transform: translate3d(-50%, 0, 0) translateX(-10px) rotate(-2deg); }
+      50% { transform: translate3d(-50%, 0, 0) translateX(10px) rotate(2deg); }
+    }
+
+    .pk-keeper {
+      transform: translate3d(-50%, 0, 0);
+      will-change: transform;
+      transition: transform 420ms var(--ease-athletic);
+    }
+
+    .pk-keeper.is-idle {
+      animation: pkKeeperIdle 1.55s ease-in-out infinite;
+    }
+
+    .pk-keeper.dive-left {
+      animation: none;
+      transform: translate3d(-50%, 12px, 0) translateX(-68px) rotate(-78deg) scale(0.95);
+    }
+
+    .pk-keeper.dive-right {
+      animation: none;
+      transform: translate3d(-50%, 12px, 0) translateX(68px) rotate(78deg) scale(0.95);
+    }
+
+    /* Rede tremendo na hora do gol */
+    @keyframes pkNetShake {
+      0%, 100% { transform: translate3d(-50%, 0, 0) scale(1); }
+      22% { transform: translate3d(calc(-50% - 3px), -2px, 0) scale(1.02, 0.98); }
+      48% { transform: translate3d(calc(-50% + 3px), 1px, 0) scale(0.99, 1.02); }
+      74% { transform: translate3d(calc(-50% - 2px), 0, 0) scale(1.01, 0.99); }
+    }
+
+    .pk-goal-frame.is-shaking {
+      animation: pkNetShake 380ms ease-out;
+    }
+
+    /* Personagem Kiko corrida + chute */
+    @keyframes pkKikoStrike {
+      0% { transform: translate3d(-50%, 0, 0) scale(1) rotate(0deg); }
+      35% { transform: translate3d(-50%, -10px, 0) scale(1.06) rotate(-8deg); }
+      65% { transform: translate3d(-50%, -14px, 0) scale(1.08) rotate(10deg); }
+      100% { transform: translate3d(-50%, -4px, 0) scale(1.02) rotate(0deg); }
+    }
+
+    .pk-kiko {
+      transform: translate3d(-50%, 0, 0);
+      will-change: transform;
+      transition: transform 320ms var(--ease-athletic);
+    }
+
+    .pk-kiko.is-kicking {
+      animation: pkKikoStrike 440ms var(--ease-athletic) forwards;
+    }
+
+    /* Trajetórias da Bola (60fps apenas transform + opacity) */
+    @keyframes pkBallLeft {
+      0% { transform: translate3d(-50%, 0, 0) scale(1) rotate(0deg); }
+      55% { transform: translate3d(calc(-50% - 56px), -92px, 0) scale(0.82) rotate(-380deg); }
+      100% { transform: translate3d(calc(-50% - 74px), -122px, 0) scale(0.68) rotate(-720deg); }
+    }
+
+    @keyframes pkBallRight {
+      0% { transform: translate3d(-50%, 0, 0) scale(1) rotate(0deg); }
+      55% { transform: translate3d(calc(-50% + 56px), -92px, 0) scale(0.82) rotate(380deg); }
+      100% { transform: translate3d(calc(-50% + 74px), -122px, 0) scale(0.68) rotate(720deg); }
+    }
+
+    @keyframes pkBallCavadinha {
+      0% { transform: translate3d(-50%, 0, 0) scale(1) rotate(0deg); }
+      45% { transform: translate3d(-50%, -118px, 0) scale(1.22) rotate(260deg); }
+      82% { transform: translate3d(-50%, -132px, 0) scale(0.84) rotate(520deg); }
+      100% { transform: translate3d(-50%, -116px, 0) scale(0.72) rotate(680deg); }
+    }
+
+    .pk-ball {
+      transform: translate3d(-50%, 0, 0);
+      will-change: transform;
+      transition: transform 300ms var(--ease-athletic), opacity 220ms ease;
+    }
+
+    .pk-ball.shoot-left {
+      animation: pkBallLeft 430ms cubic-bezier(0.22, 0.88, 0.36, 1) forwards;
+    }
+
+    .pk-ball.shoot-right {
+      animation: pkBallRight 430ms cubic-bezier(0.22, 0.88, 0.36, 1) forwards;
+    }
+
+    .pk-ball.shoot-center {
+      animation: pkBallCavadinha 640ms cubic-bezier(0.25, 0.8, 0.35, 1) forwards;
+    }
+
+    /* Pop-in do Balão de Fala & Placar & Banner de Gol */
+    @keyframes pkBubblePop {
+      0% { opacity: 0.35; transform: scale(0.92) translate3d(0, 4px, 0); }
+      60% { opacity: 1; transform: scale(1.03) translate3d(0, -1px, 0); }
+      100% { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
+    }
+
+    .pk-bubble-pop {
+      animation: pkBubblePop 300ms var(--ease-athletic);
+    }
+
+    @keyframes pkScorePulse {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.38); }
+      100% { transform: scale(1); }
+    }
+
+    .pk-score-pulse {
+      animation: pkScorePulse 380ms var(--ease-athletic);
+    }
+
+    .pk-goal-banner {
+      opacity: 0;
+      transform: translate3d(-50%, -50%, 0) scale(0.75);
+      pointer-events: none;
+      transition: transform 280ms var(--ease-athletic), opacity 220ms ease;
+    }
+
+    .pk-goal-banner.is-visible {
+      opacity: 1;
+      transform: translate3d(-50%, -50%, 0) scale(1);
+    }
+
+    @keyframes pkConfettiBurst {
+      0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(0.6) rotate(0deg);
+      }
+      75% { opacity: 0.95; }
+      100% {
+        opacity: 0;
+        transform: translate3d(var(--cx, 0px), var(--cy, -70px), 0) scale(1.05) rotate(var(--cr, 220deg));
+      }
+    }
+
+    .pk-confetti-piece {
+      position: absolute;
+      pointer-events: none;
+      will-change: transform, opacity;
+      animation: pkConfettiBurst var(--cd, 760ms) var(--ease-athletic) forwards;
+    }
+
+    /* Tabular Numerals */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Reduced Motion Compliance */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .avatar-ring-spin,
+      .avatar-glow,
+      .shimmer-surface::after,
+      .bg-ball-a,
+      .bg-ball-b,
+      .bg-ball-c,
+      .ball-bounce,
+      .trophy-sway,
+      .pk-target,
+      .pk-keeper.is-idle,
+      .animate-ping {
+        animation: none !important;
+      }
+      .glass-card-hover,
+      .modal-backdrop,
+      .modal-panel,
+      .toast-banner {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body ontouchstart="" class="stadium-backdrop min-h-screen antialiased selection:bg-gold/30 selection:text-white">
+
+  <!-- AMBIENT STADIUM LAYER: Tactical Pitch SVG + Discreet Floating Footballs -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+    <div class="absolute inset-0 turf-stripes"></div>
+
+    <!-- Tactical Football Pitch Blueprint SVG -->
+    <svg
+      class="absolute inset-0 w-full h-full opacity-[0.05] text-white"
+      viewBox="0 0 800 1200"
+      preserveAspectRatio="xMidYMid slice"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <rect x="44" y="44" width="712" height="1112" stroke="currentColor" stroke-width="1.5" />
+      <line x1="44" y1="600" x2="756" y2="600" stroke="currentColor" stroke-width="1.5" />
+      <circle cx="400" cy="600" r="108" stroke="currentColor" stroke-width="1.5" />
+      <circle cx="400" cy="600" r="4" fill="currentColor" />
+      <rect x="190" y="44" width="420" height="184" stroke="currentColor" stroke-width="1.5" />
+      <rect x="292" y="44" width="216" height="68" stroke="currentColor" stroke-width="1.5" />
+      <circle cx="400" cy="172" r="3.5" fill="currentColor" />
+      <path d="M318 228 A 104 104 0 0 0 482 228" stroke="currentColor" stroke-width="1.5" />
+      <rect x="190" y="972" width="420" height="184" stroke="currentColor" stroke-width="1.5" />
+      <rect x="292" y="1088" width="216" height="68" stroke="currentColor" stroke-width="1.5" />
+      <circle cx="400" cy="1028" r="3.5" fill="currentColor" />
+      <path d="M318 972 A 104 104 0 0 1 482 972" stroke="currentColor" stroke-width="1.5" />
+      <path d="M44 74 A 30 30 0 0 0 74 44" stroke="currentColor" stroke-width="1.5" />
+      <path d="M726 44 A 30 30 0 0 0 756 74" stroke="currentColor" stroke-width="1.5" />
+      <path d="M44 1126 A 30 30 0 0 1 74 1156" stroke="currentColor" stroke-width="1.5" />
+      <path d="M726 1156 A 30 30 0 0 1 756 1126" stroke="currentColor" stroke-width="1.5" />
+    </svg>
+
+    <!-- 3 Bolas de Futebol Flutuantes Discretas (opacity 0.055 - 0.075, 60fps transform-only) -->
+    <svg class="bg-ball-a absolute top-[11%] left-[6%] w-16 h-16 text-gold opacity-[0.065]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="32" cy="32" r="28" />
+      <polygon points="32,20 43,28 39,41 25,41 21,28" fill="currentColor" fill-opacity="0.22" />
+      <line x1="32" y1="4" x2="32" y2="20" />
+      <line x1="58" y1="23" x2="43" y2="28" />
+      <line x1="49" y1="54" x2="39" y2="41" />
+      <line x1="15" y1="54" x2="25" y2="41" />
+      <line x1="6" y1="23" x2="21" y2="28" />
+    </svg>
+
+    <svg class="bg-ball-b absolute top-[46%] right-[4%] w-20 h-20 text-turf-bright opacity-[0.06]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="32" cy="32" r="28" />
+      <polygon points="32,20 43,28 39,41 25,41 21,28" fill="currentColor" fill-opacity="0.2" />
+      <line x1="32" y1="4" x2="32" y2="20" />
+      <line x1="58" y1="23" x2="43" y2="28" />
+      <line x1="49" y1="54" x2="39" y2="41" />
+      <line x1="15" y1="54" x2="25" y2="41" />
+      <line x1="6" y1="23" x2="21" y2="28" />
+    </svg>
+
+    <svg class="bg-ball-c absolute bottom-[10%] left-[8%] w-14 h-14 text-white opacity-[0.055]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6">
+      <circle cx="32" cy="32" r="28" />
+      <polygon points="32,20 43,28 39,41 25,41 21,28" fill="currentColor" fill-opacity="0.18" />
+      <line x1="32" y1="4" x2="32" y2="20" />
+      <line x1="58" y1="23" x2="43" y2="28" />
+      <line x1="49" y1="54" x2="39" y2="41" />
+      <line x1="15" y1="54" x2="25" y2="41" />
+      <line x1="6" y1="23" x2="21" y2="28" />
+    </svg>
+  </div>
+
+  <!-- MAIN BIO CONTAINER (Mobile-First max-w-md, Safe Areas para iPhone & Android) -->
+  <div class="safe-viewport relative z-10 min-h-screen flex flex-col items-center justify-start sm:py-8">
+    <main class="w-full max-w-md mx-auto flex flex-col gap-5 sm:bg-white/[0.03] sm:backdrop-blur-xl sm:border sm:border-white/10 sm:rounded-[30px] sm:p-6 sm:shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_28px_80px_rgba(0,0,0,0.68)]">
+
+      <!-- 1. BARRA SUPERIOR DISCRETA -->
+      <header class="reveal-item flex items-center justify-between gap-2" style="--delay: 0ms;">
+        <div class="inline-flex items-center gap-1.5 shrink-0">
+          <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-turf-bright opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-turf-bright shadow-[0_0_9px_rgba(34,197,94,0.9)]"></span>
+          </span>
+          <span class="text-[11px] font-semibold tracking-wide uppercase text-slate-200 whitespace-nowrap">
+            Disponível para Parcerias
+          </span>
+        </div>
+
+        <button
+          id="openShareBtn"
+          type="button"
+          aria-label="Compartilhar perfil e QR Code"
+          class="glass-card glass-card-hover inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold text-white hover:border-gold/50 hover:text-gold active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold shrink-0"
+        >
+          <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+          <span class="whitespace-nowrap">Compartilhar</span>
+        </button>
+      </header>
+
+      <!-- 2. HERO / CARTÃO DE PERFIL DO ATLETA -->
+      <section class="reveal-item relative flex flex-col items-center text-center pt-1" style="--delay: 70ms;" aria-label="Perfil do Atleta">
+        <!-- Feixe de Luz Holofote Dourado e Verde atrás da Foto -->
+        <div class="hero-spotlight absolute -top-6 left-1/2 -translate-x-1/2 w-72 h-40 rounded-full" aria-hidden="true"></div>
+
+        <!-- Foto Circular com Aro Duplo Animado + Badge 10 + Botão Embaixadinha Interativo -->
+        <div class="relative mb-4">
+          <!-- Outer Pulse Halo -->
+          <div class="avatar-glow absolute -inset-3 rounded-full pointer-events-none" aria-hidden="true"></div>
+
+          <!-- Rotating Gradient Ring -->
+          <div class="relative p-[3px] rounded-full overflow-hidden shadow-[0_0_34px_rgba(245,184,0,0.22)]">
+            <div class="avatar-ring-spin absolute -inset-4 pointer-events-none" aria-hidden="true"></div>
+            <div class="relative w-28 h-28 sm:w-[118px] sm:h-[118px] rounded-full bg-stadium p-[3px]">
+              <div class="relative w-full h-full rounded-full overflow-hidden bg-surface flex items-center justify-center">
+                <img
+                  id="profileAvatarImg"
+                  src="https://i.postimg.cc/d30LKbPV/logo.jpg"
+                  alt="Marcos André (@kikoloco02) — Camisa 10"
+                  referrerpolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                  onerror="handleAvatarError(this)"
+                />
+                <!-- Fallback Estilizado (K10 / MA) se a imagem falhar -->
+                <div
+                  id="profileAvatarFallback"
+                  class="hidden absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-br from-[#19212C] via-[#11161D] to-[#090C10] border border-gold/30 rounded-full"
+                  aria-hidden="true"
+                >
+                  <span class="font-display italic font-extrabold text-3xl leading-none tracking-tight text-gold">K10</span>
+                  <span class="text-[10px] font-bold tracking-[0.2em] text-slate-300 mt-0.5">MA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botão Interativo "Embaixadinha / Toque na Bola" no canto superior esquerdo -->
+          <button
+            id="juggleBallBtn"
+            type="button"
+            aria-label="Fazer embaixadinha — toque na bola"
+            title="Toque na bola!"
+            class="ball-bounce absolute -top-1 -left-2 w-10 h-10 rounded-full bg-stadium/90 backdrop-blur-md border border-gold/45 shadow-[0_6px_18px_rgba(245,184,0,0.28)] flex items-center justify-center text-lg leading-none cursor-pointer active:scale-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <span aria-hidden="true">⚽</span>
+          </button>
+
+          <!-- Badge Flutuante Camisa 10 -->
+          <div
+            class="absolute -bottom-1 -right-1 w-9 h-9 rounded-full bg-gradient-to-br from-gold-light via-gold to-gold-deep text-stadium border-[3px] border-stadium flex items-center justify-center shadow-[0_6px_18px_rgba(245,184,0,0.45)]"
+            title="Camisa 10"
+          >
+            <span class="font-display italic font-extrabold text-lg leading-none -ml-0.5">10</span>
+          </div>
+        </div>
+
+        <!-- Nome + Selo Verificado Esportivo -->
+        <div class="relative flex items-center justify-center gap-2">
+          <h1 class="font-display italic font-extrabold text-[42px] sm:text-[46px] leading-[0.95] tracking-tight text-white uppercase drop-shadow-[0_4px_18px_rgba(0,0,0,0.45)]">
+            Marcos André
+          </h1>
+          <span
+            class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-gold/15 text-gold border border-gold/45 shrink-0 shadow-[0_0_12px_rgba(245,184,0,0.28)]"
+            title="Atleta Verificado"
+            aria-label="Atleta Verificado"
+          >
+            <i data-lucide="badge-check" class="w-4 h-4 fill-gold text-stadium"></i>
+          </span>
+        </div>
+
+        <!-- User & Apelido -->
+        <p class="mt-1.5 text-sm font-medium text-slate-300 tracking-wide">
+          <span class="text-gold font-semibold">@kikoloco02</span>
+          <span class="mx-1.5 text-slate-600" aria-hidden="true">•</span>
+          <span class="text-slate-200">"Kiko"</span>
+        </p>
+
+        <!-- Badge de Destaque (Glass + Shimmer Metálico) -->
+        <div class="glass-card shimmer-surface shimmer-badge mt-3.5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-gold/35">
+          <span class="inline-flex text-sm leading-none" aria-hidden="true">⚽</span>
+          <span class="font-display font-bold text-sm tracking-[0.12em] text-gold-light uppercase">
+            Camisa 10 <span class="text-slate-500 mx-1">•</span> Atleta Profissional
+          </span>
+        </div>
+
+        <!-- Bio / Slogan Estruturada -->
+        <div class="mt-4 w-full max-w-sm space-y-1.5 text-[13.5px] leading-relaxed text-slate-300">
+          <p class="font-semibold text-white">Jogador de Futebol Profissional</p>
+          <p class="text-slate-300/85">
+            Profissional <span class="text-gold/80 mx-1">•</span> Várzea <span class="text-gold/80 mx-1">•</span> Futsal <span class="text-gold/80 mx-1">•</span> Fut7
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 pt-0.5 text-xs font-medium text-slate-300">
+            <span>🎯 Foco • Trabalho • Evolução</span>
+            <span class="text-slate-600" aria-hidden="true">|</span>
+            <span>📍 Brasil</span>
+          </div>
+        </div>
+
+        <!-- Estatísticas Rápidas (3 Colunas Glassmorphism estilo Card de Jogador) -->
+        <div class="mt-5 w-full grid grid-cols-3 gap-2.5">
+          <div class="glass-card rounded-2xl px-2.5 py-3.5 flex flex-col items-center justify-center">
+            <span
+              class="font-display italic font-extrabold text-[27px] leading-none text-white tabular-nums"
+              data-countup="8.5"
+              data-decimals="1"
+              data-suffix="K+"
+            >8.5K+</span>
+            <span class="mt-1 text-[11px] font-medium text-slate-400">Seguidores</span>
+          </div>
+
+          <div class="glass-card rounded-2xl px-2.5 py-3.5 flex flex-col items-center justify-center">
+            <span
+              class="font-display italic font-extrabold text-[27px] leading-none text-gold tabular-nums"
+              data-countup="4"
+              data-decimals="0"
+              data-suffix=""
+            >4</span>
+            <span class="mt-1 text-[11px] font-medium text-slate-400">Modalidades</span>
+          </div>
+
+          <div class="glass-card rounded-2xl px-2.5 py-3.5 flex flex-col items-center justify-center">
+            <span class="font-display italic font-extrabold text-[25px] leading-none text-turf-bright tracking-tight">
+              BR / MX
+            </span>
+            <span class="mt-1 text-[11px] font-medium text-slate-400 leading-tight">Nacional &amp; Int.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. BOTÕES PRINCIPAIS (ALTA CONVERSÃO & TOUCH-FRIENDLY 68px+) -->
+      <section class="reveal-item flex flex-col gap-3" style="--delay: 140ms;" aria-label="Links Oficiais e Contato">
+
+        <!--
+          =========================================================================
+          DICA PARA TROCAR PELO WHATSAPP NO FUTURO:
+          Basta substituir o href abaixo de "https://www.instagram.com/kikoloco02"
+          por: "https://wa.me/55DDDSEUNUMERO?text=Ol%C3%A1%20Marcos%20Andr%C3%A9!%20Gostaria%20de%20falar%20sobre%20parcerias%20ou%20jogos."
+          =========================================================================
+        -->
+        <!-- BOTÃO 1: DESTAQUE OURO COM SHIMMER + MICRO-BALANÇO NO TROFÉU -->
+        <a
+          href="https://www.instagram.com/kikoloco02"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-spark="gold"
+          class="action-card shimmer-surface group relative flex items-center gap-3.5 w-full min-h-[74px] p-4 rounded-2xl bg-gradient-to-r from-[#F5B800] via-[#FACC15] to-[#E5A400] text-stadium border border-gold-light/60 shadow-[0_0_25px_rgba(245,184,0,0.28),inset_0_1px_0_rgba(255,255,255,0.55)] hover:shadow-[0_0_36px_rgba(245,184,0,0.45)] active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-stadium"
+        >
+          <div class="icon-zoom w-12 h-12 rounded-xl bg-stadium/15 border border-stadium/20 flex items-center justify-center shrink-0">
+            <i data-lucide="trophy" class="trophy-sway w-6 h-6 text-stadium stroke-[2.3]"></i>
+          </div>
+          <div class="flex-1 min-w-0">
+            <span class="block font-display font-extrabold text-[20px] leading-tight tracking-wide uppercase text-stadium">
+              Parcerias, Patrocínios &amp; Jogos / X1
+            </span>
+            <span class="block text-[12px] font-semibold text-stadium/85 leading-snug mt-0.5">
+              Fale direto no Direct para convites, marcas e eventos
+            </span>
+          </div>
+          <div class="arrow-shift w-9 h-9 rounded-full bg-stadium/15 flex items-center justify-center shrink-0">
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-stadium stroke-[2.5]"></i>
+          </div>
+        </a>
+
+        <!-- BOTÃO 2: INSTAGRAM OFICIAL (SVG INLINE OBRIGATÓRIO + GLOW INSTAGRAM) -->
+        <a
+          href="https://www.instagram.com/kikoloco02"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-spark="gold"
+          class="action-card glass-card glass-card-hover group flex items-center gap-3.5 w-full min-h-[70px] p-3.5 rounded-2xl hover:border-gold/55 hover:shadow-[0_10px_30px_rgba(245,184,0,0.16)] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+        >
+          <div class="icon-zoom w-12 h-12 rounded-xl bg-gradient-to-br from-[#F58529]/30 via-[#DD2A7B]/25 to-[#F5B800]/25 border border-[#F5B800]/40 shadow-[0_0_20px_rgba(245,133,41,0.28)] flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-[#F5B800]">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <span class="block font-display font-bold text-[20px] leading-tight tracking-wide text-white">
+              Instagram <span class="text-gold font-semibold">• @kikoloco02</span>
+            </span>
+            <span class="block text-[12px] text-slate-300/80 leading-snug mt-0.5">
+              Gols, lances, bastidores e dia a dia
+            </span>
+          </div>
+          <i data-lucide="arrow-up-right" class="arrow-shift w-5 h-5 text-slate-400 group-hover:text-gold shrink-0"></i>
+        </a>
+
+        <!-- BOTÃO 3: THREADS OFICIAL (SVG INLINE NÍTIDO + GLOW VERDE/BRANCO NEON) -->
+        <a
+          href="https://www.threads.com/@kikoloco02?xmt=AQG0KZI9_I-_cxDlWujubYyCqlF1u5tJ1DMwHou21M6JwAg"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-spark="turf"
+          class="action-card glass-card glass-card-hover group flex items-center gap-3.5 w-full min-h-[70px] p-3.5 rounded-2xl hover:border-turf-bright/60 hover:shadow-[0_10px_30px_rgba(16,185,129,0.18)] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+        >
+          <div class="icon-zoom w-12 h-12 rounded-xl bg-gradient-to-br from-turf/30 via-emerald-400/20 to-white/15 border border-turf-bright/45 shadow-[0_0_20px_rgba(16,185,129,0.3)] flex items-center justify-center shrink-0 text-white">
+            <!-- Threads Logo SVG Inline -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-[#22C55E]" aria-hidden="true">
+              <path d="M19.5 11.7a7.8 7.8 0 1 0-3.2 6.6"/>
+              <path d="M15.4 11.4c-.1-2.2-1.4-3.6-3.6-3.6-1.9 0-3.3 1.1-3.5 2.7"/>
+              <path d="M15.4 11.4c.1 2.2-1.1 3.9-3.4 3.9-1.7 0-2.9-.9-2.9-2.2 0-1.4 1.2-2.2 3.1-2.2 1.2 0 2.3.3 3.2.8 1.4.8 2.1 1.9 2.1 3.1 0 1.4-.9 2.5-2.3 2.5"/>
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <span class="block font-display font-bold text-[20px] leading-tight tracking-wide text-white">
+              Threads <span class="text-turf-bright font-semibold">• @kikoloco02</span>
+            </span>
+            <span class="block text-[12px] text-slate-300/80 leading-snug mt-0.5">
+              Acompanhe atualizações e resenha
+            </span>
+          </div>
+          <i data-lucide="arrow-up-right" class="arrow-shift w-5 h-5 text-slate-400 group-hover:text-turf-bright shrink-0"></i>
+        </a>
+      </section>
+
+      <!-- 4. MINI GAME KIKO! (SIMULADOR DE PÊNALTIS 100% MOBILE-FIRST) -->
+      <section
+        id="miniGameKiko"
+        class="reveal-item relative overflow-hidden bg-[#10151C]/90 backdrop-blur-md border border-[#F5B800]/30 rounded-2xl p-4 shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_18px_40px_rgba(0,0,0,0.55)]"
+        style="--delay: 200ms;"
+        aria-label="Mini Game Kiko — Simulador de Pênaltis"
+      >
+        <!-- Camada interna de confetes dourados no gol -->
+        <div id="pkConfettiLayer" class="absolute inset-0 pointer-events-none overflow-hidden z-30" aria-hidden="true"></div>
+
+        <!-- Cabeçalho do Mini Game -->
+        <div class="text-center">
+          <h2 class="font-display italic font-extrabold text-[26px] leading-none tracking-wide uppercase text-white">
+            <span aria-hidden="true">⚽</span> MINI GAME <span class="text-gold">KIKO!</span>
+          </h2>
+          <p class="mt-1 text-[11.5px] leading-snug text-slate-300/85">
+            Escolha o canto e bata o pênalti — o Camisa 10 não perdoa!
+          </p>
+
+          <!-- Placar ao Vivo -->
+          <div class="mt-3 inline-flex items-center justify-center gap-2.5 px-3.5 py-1.5 rounded-xl bg-stadium/85 border border-white/10 shadow-inner">
+            <div class="flex items-center gap-1.5">
+              <span class="font-display font-bold text-xs tracking-wider uppercase text-gold">KIKO</span>
+              <span
+                id="pkScoreKiko"
+                class="inline-flex items-center justify-center min-w-[26px] h-6 px-1.5 rounded-md bg-gold/20 border border-gold/50 font-display italic font-extrabold text-base leading-none text-gold-light tabular-nums"
+              >0</span>
+            </div>
+            <span class="font-display italic font-bold text-xs text-slate-500">X</span>
+            <div class="flex items-center gap-1.5">
+              <span
+                id="pkScoreKeeper"
+                class="inline-flex items-center justify-center min-w-[26px] h-6 px-1.5 rounded-md bg-white/[0.05] border border-white/10 font-display italic font-extrabold text-base leading-none text-slate-400 tabular-nums"
+              >0</span>
+              <span class="font-display font-bold text-xs tracking-wider uppercase text-slate-400">GOLEIRO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Balão de Fala do Kiko (Estilo Quadrinho Esportivo / Chaves) -->
+        <div class="mt-3 relative flex justify-center">
+          <div
+            id="pkSpeechBubble"
+            class="relative w-full max-w-[332px] rounded-xl bg-[#090C10]/95 border border-[#F5B800]/65 px-3.5 py-2 text-center shadow-[0_6px_20px_rgba(0,0,0,0.45)]"
+          >
+            <span class="block text-[10px] font-bold uppercase tracking-[0.12em] text-gold mb-0.5">
+              Kiko Camisa 10 diz:
+            </span>
+            <p id="pkSpeechText" class="text-[12.5px] font-semibold leading-snug text-white">
+              "Escolhe o canto aí, gentalha!"
+            </p>
+            <!-- Pontinha do balão -->
+            <span
+              class="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-[#090C10] border-r border-b border-[#F5B800]/65"
+              aria-hidden="true"
+            ></span>
+          </div>
+        </div>
+
+        <!-- Arena: Gramado Noturno + Trave + Goleiro + Kiko + Bola -->
+        <div class="pk-pitch relative mt-3 w-full h-[238px] rounded-2xl border border-white/15 overflow-hidden select-none shadow-inner">
+          <!-- Linhas Táticas da Área (SVG leve) -->
+          <svg
+            class="absolute inset-0 w-full h-full pointer-events-none opacity-45"
+            viewBox="0 0 360 238"
+            preserveAspectRatio="none"
+            fill="none"
+            aria-hidden="true"
+          >
+            <!-- Linha de Fundo -->
+            <line x1="0" y1="68" x2="360" y2="68" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.7" />
+            <!-- Pequena Área -->
+            <rect x="82" y="68" width="196" height="44" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.55" />
+            <!-- Grande Área -->
+            <rect x="26" y="68" width="308" height="128" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.55" />
+            <!-- Meia-lua -->
+            <path d="M124 196 A 64 34 0 0 0 236 196" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.55" />
+            <!-- Marca do Pênalti -->
+            <circle cx="180" cy="172" r="4" fill="#FFFFFF" fill-opacity="0.9" />
+          </svg>
+
+          <!-- Trave Branca com Rede Estilizada -->
+          <div
+            id="pkGoalFrame"
+            class="pk-goal-frame absolute top-3 left-1/2 -translate-x-1/2 w-[82%] max-w-[290px] h-[74px] rounded-t-lg border-t-[4px] border-x-[4px] border-white/95 bg-black/25 shadow-[0_6px_18px_rgba(0,0,0,0.45)] overflow-visible z-10"
+          >
+            <div class="pk-goal-net absolute inset-0 rounded-t-sm"></div>
+
+            <!-- 3 Alvos Pulsantes Clicáveis Dentro do Gol -->
+            <button
+              type="button"
+              data-pk-shot="left"
+              aria-label="Chutar no canto esquerdo"
+              class="pk-target absolute top-1.5 left-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+            >
+              <span class="w-2.5 h-2.5 rounded-full bg-gold shadow-[0_0_10px_#F5B800]"></span>
+            </button>
+
+            <button
+              type="button"
+              data-pk-shot="center"
+              aria-label="Bater de cavadinha no meio"
+              class="pk-target absolute top-1 left-1/2 -translate-x-1/2 w-11 h-11 rounded-full border-2 border-dashed border-turf-bright bg-turf/15 hover:bg-turf/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+              style="animation-delay: 250ms;"
+            >
+              <span class="w-2.5 h-2.5 rounded-full bg-turf-bright shadow-[0_0_10px_#22C55E]"></span>
+            </button>
+
+            <button
+              type="button"
+              data-pk-shot="right"
+              aria-label="Chutar no canto direito"
+              class="pk-target absolute top-1.5 right-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+              style="animation-delay: 500ms;"
+            >
+              <span class="w-2.5 h-2.5 rounded-full bg-gold shadow-[0_0_10px_#F5B800]"></span>
+            </button>
+          </div>
+
+          <!-- Goleiro Estilizado com Luvas (Sempre Pula para o Lado Errado) -->
+          <div
+            id="pkKeeper"
+            class="pk-keeper is-idle absolute top-[34px] left-1/2 z-20 flex flex-col items-center pointer-events-none"
+            aria-hidden="true"
+          >
+            <!-- Cabeça / Expressão do Goleiro -->
+            <div
+              id="pkKeeperFace"
+              class="w-7 h-7 rounded-full bg-slate-900 border-2 border-emerald-300 flex items-center justify-center text-sm leading-none shadow-md"
+            >😠</div>
+            <!-- Tronco + Braços com Luvas -->
+            <div class="relative -mt-0.5 flex items-center justify-center">
+              <!-- Luva Esquerda -->
+              <span class="w-3.5 h-3.5 rounded-full bg-white border-2 border-gold shadow-sm -mr-1 -mt-2"></span>
+              <!-- Camisa de Goleiro -->
+              <div class="w-9 h-7 rounded-t-lg rounded-b-sm bg-gradient-to-b from-emerald-500 to-teal-700 border border-white/35 flex items-center justify-center shadow-md">
+                <span class="font-display font-extrabold text-[11px] leading-none text-white">1</span>
+              </div>
+              <!-- Luva Direita -->
+              <span class="w-3.5 h-3.5 rounded-full bg-white border-2 border-gold shadow-sm -ml-1 -mt-2"></span>
+            </div>
+            <!-- Pernas -->
+            <div class="flex gap-1.5 -mt-0.5">
+              <span class="w-2 h-4 rounded-b bg-slate-900 border border-white/20"></span>
+              <span class="w-2 h-4 rounded-b bg-slate-900 border border-white/20"></span>
+            </div>
+          </div>
+
+          <!-- Bola de Futebol na Marca do Pênalti -->
+          <div
+            id="pkBall"
+            class="pk-ball absolute top-[158px] left-1/2 z-20 pointer-events-none flex flex-col items-center"
+            aria-hidden="true"
+          >
+            <span class="text-[24px] leading-none drop-shadow-[0_4px_8px_rgba(0,0,0,0.65)]">⚽</span>
+          </div>
+
+          <!-- Personagem do Kiko (Cabeça com Logo Oficial + Corpo Camisa 10 Dourada/Preta) -->
+          <div
+            id="pkKiko"
+            class="pk-kiko absolute bottom-1.5 left-1/2 z-20 flex flex-col items-center pointer-events-none"
+            aria-hidden="true"
+          >
+            <!-- Cabeça Circular com Logo Oficial do Kiko -->
+            <div class="relative w-10 h-10 rounded-full border-2 border-[#F5B800] bg-stadium overflow-hidden shadow-[0_0_14px_rgba(245,184,0,0.5)] z-10 flex items-center justify-center">
+              <img
+                src="https://i.postimg.cc/d30LKbPV/logo.jpg"
+                alt="Kiko"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="handleMiniKikoError(this)"
+              />
+              <span class="pk-kiko-fallback hidden font-display italic font-extrabold text-sm leading-none text-gold">K10</span>
+            </div>
+            <!-- Corpo Esportivo Camisa 10 Preta & Dourada -->
+            <svg class="w-11 h-9 -mt-1.5 drop-shadow-[0_4px_8px_rgba(0,0,0,0.6)]" viewBox="0 0 44 36" fill="none">
+              <!-- Ombros / Camisa Preta & Dourada -->
+              <path d="M8 6 L16 2 H28 L36 6 L40 15 L33 17 L31 12 V23 H13 V12 L11 17 L4 15 L8 6 Z" fill="#090C10" stroke="#F5B800" stroke-width="1.6" />
+              <!-- Faixa Dourada -->
+              <rect x="14" y="4" width="16" height="3.2" rx="1" fill="#F5B800" fill-opacity="0.9" />
+              <!-- Número 10 -->
+              <text x="22" y="18.5" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="800" font-style="italic" font-size="11" fill="#F5B800">10</text>
+              <!-- Calção -->
+              <path d="M13 23 H31 L33 30 H24 L22 26.5 L20 30 H11 L13 23 Z" fill="#18202A" stroke="#F5B800" stroke-width="1.1" />
+              <!-- Chuteiras Douradas -->
+              <rect x="13" y="30" width="5.5" height="4.5" rx="1.5" fill="#F5B800" />
+              <rect x="25.5" y="30" width="5.5" height="4.5" rx="1.5" fill="#F5B800" />
+            </svg>
+          </div>
+
+          <!-- Banner de Comemoração do Gol -->
+          <div
+            id="pkGoalBanner"
+            class="pk-goal-banner absolute top-1/2 left-1/2 z-30 w-[88%] max-w-[280px] rounded-2xl bg-gradient-to-r from-[#F5B800] via-[#FDE047] to-[#EAB308] border-2 border-white/80 px-3 py-2 text-center shadow-[0_12px_32px_rgba(245,184,0,0.55)]"
+            role="status"
+            aria-live="polite"
+          >
+            <span class="block font-display italic font-extrabold text-[22px] leading-none tracking-wide uppercase text-stadium">
+              GOOOOOL DO KIKO! ⚽🔥
+            </span>
+          </div>
+        </div>
+
+        <!-- 3 Botões Grandes para o Polegar (Mobile-First) -->
+        <div id="pkControlsGrid" class="mt-3 grid grid-cols-3 gap-2">
+          <button
+            type="button"
+            data-pk-shot="left"
+            class="pk-btn glass-card min-h-[54px] px-2 py-2 rounded-xl flex flex-col items-center justify-center gap-0.5 text-white hover:border-gold/60 active:scale-[0.96] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <span class="text-base leading-none" aria-hidden="true">⬅️</span>
+            <span class="font-display font-bold text-[14px] tracking-wide uppercase">Esquerda</span>
+          </button>
+
+          <button
+            type="button"
+            data-pk-shot="center"
+            class="pk-btn glass-card min-h-[54px] px-2 py-2 rounded-xl flex flex-col items-center justify-center gap-0.5 text-white border-turf/35 hover:border-turf-bright/70 active:scale-[0.96] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+          >
+            <span class="text-base leading-none" aria-hidden="true">⬆️</span>
+            <span class="font-display font-bold text-[14px] tracking-wide uppercase text-turf-bright">Cavadinha</span>
+          </button>
+
+          <button
+            type="button"
+            data-pk-shot="right"
+            class="pk-btn glass-card min-h-[54px] px-2 py-2 rounded-xl flex flex-col items-center justify-center gap-0.5 text-white hover:border-gold/60 active:scale-[0.96] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <span class="text-base leading-none" aria-hidden="true">➡️</span>
+            <span class="font-display font-bold text-[14px] tracking-wide uppercase">Direita</span>
+          </button>
+        </div>
+
+        <!-- Botão Rápido "Bater Outro Pênalti" (aparece durante a comemoração) -->
+        <button
+          id="pkResetBtn"
+          type="button"
+          class="pk-btn hidden mt-2.5 w-full min-h-[48px] rounded-xl bg-gradient-to-r from-gold to-gold-deep text-stadium font-display font-extrabold text-[16px] tracking-wider uppercase shadow-[0_0_20px_rgba(245,184,0,0.3)] active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        >
+          ⚽ Bater Outro Pênalti
+        </button>
+      </section>
+
+      <!-- 5. SEÇÃO "MODALIDADES EM CAMPO" (GRID 2x2 GLASSMORPHISM) -->
+      <section class="reveal-item" style="--delay: 260ms;" aria-label="Modalidades em Campo">
+        <div class="flex items-center justify-between mb-2.5 px-0.5">
+          <h2 class="font-display font-bold text-lg tracking-[0.06em] uppercase text-white">
+            Modalidades em Campo
+          </h2>
+          <span class="text-[11px] font-medium text-slate-400">Versatilidade 360°</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <!-- Modalidade 1 -->
+          <a
+            href="https://www.instagram.com/kikoloco02"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-spark="gold"
+            class="action-card glass-card glass-card-hover group rounded-2xl hover:border-gold/55 p-4 flex flex-col justify-between min-h-[112px] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <div class="flex items-center justify-between">
+              <div class="icon-zoom w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 shadow-[0_0_16px_rgba(245,184,0,0.18)] flex items-center justify-center text-gold">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <span class="font-display italic font-bold text-xs tracking-wider text-slate-400 group-hover:text-gold transition-colors">11x11</span>
+            </div>
+            <div class="mt-3">
+              <h3 class="font-display font-bold text-[18px] leading-tight text-white">Futebol Profissional</h3>
+              <p class="text-[11.5px] text-slate-400 mt-0.5">Campo</p>
+            </div>
+          </a>
+
+          <!-- Modalidade 2 -->
+          <a
+            href="https://www.instagram.com/kikoloco02"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-spark="turf"
+            class="action-card glass-card glass-card-hover group rounded-2xl hover:border-turf-bright/60 p-4 flex flex-col justify-between min-h-[112px] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+          >
+            <div class="flex items-center justify-between">
+              <div class="icon-zoom w-10 h-10 rounded-xl bg-turf/15 border border-turf-bright/30 shadow-[0_0_16px_rgba(16,185,129,0.2)] flex items-center justify-center text-turf-bright">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <span class="font-display italic font-bold text-xs tracking-wider text-slate-400 group-hover:text-turf-bright transition-colors">CBF7</span>
+            </div>
+            <div class="mt-3">
+              <h3 class="font-display font-bold text-[18px] leading-tight text-white">Fut7</h3>
+              <p class="text-[11.5px] text-slate-400 mt-0.5">CBF7 / Competições</p>
+            </div>
+          </a>
+
+          <!-- Modalidade 3 -->
+          <a
+            href="https://www.instagram.com/kikoloco02"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-spark="gold"
+            class="action-card glass-card glass-card-hover group rounded-2xl hover:border-gold/55 p-4 flex flex-col justify-between min-h-[112px] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <div class="flex items-center justify-between">
+              <div class="icon-zoom w-10 h-10 rounded-xl bg-gold/15 border border-gold/30 shadow-[0_0_16px_rgba(245,184,0,0.18)] flex items-center justify-center text-gold">
+                <i data-lucide="zap" class="w-5 h-5"></i>
+              </div>
+              <span class="font-display italic font-bold text-xs tracking-wider text-slate-400 group-hover:text-gold transition-colors">5x5</span>
+            </div>
+            <div class="mt-3">
+              <h3 class="font-display font-bold text-[18px] leading-tight text-white">Futsal</h3>
+              <p class="text-[11.5px] text-slate-400 mt-0.5">Quadra &amp; Agilidade</p>
+            </div>
+          </a>
+
+          <!-- Modalidade 4 -->
+          <a
+            href="https://www.instagram.com/kikoloco02"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-spark="turf"
+            class="action-card glass-card glass-card-hover group rounded-2xl hover:border-turf-bright/60 p-4 flex flex-col justify-between min-h-[112px] active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+          >
+            <div class="flex items-center justify-between">
+              <div class="icon-zoom w-10 h-10 rounded-xl bg-turf/15 border border-turf-bright/30 shadow-[0_0_16px_rgba(16,185,129,0.2)] flex items-center justify-center text-turf-bright">
+                <i data-lucide="flame" class="w-5 h-5"></i>
+              </div>
+              <span class="font-display italic font-bold text-xs tracking-wider text-slate-400 group-hover:text-turf-bright transition-colors">X1</span>
+            </div>
+            <div class="mt-3">
+              <h3 class="font-display font-bold text-[18px] leading-tight text-white">Várzea &amp; X1</h3>
+              <p class="text-[11.5px] text-slate-400 mt-0.5">Desafios &amp; Campeonatos</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 6. RODAPÉ PROFISSIONAL -->
+      <footer class="reveal-item pt-3.5 pb-1 border-t border-white/10 text-center" style="--delay: 320ms;">
+        <p class="font-display italic font-bold text-base tracking-[0.14em] uppercase text-gold">
+          "Foco • Trabalho • Evolução"
+        </p>
+        <p class="mt-1.5 text-[11.5px] text-slate-400">
+          © <span id="currentYear"></span> Marcos André (@kikoloco02). Todos os direitos reservados.
+        </p>
+        <div class="mt-3 flex items-center justify-center">
+          <button
+            id="footerShareBtn"
+            type="button"
+            class="min-h-[44px] inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white active:scale-[0.97] transition-all py-2 px-4 rounded-xl bg-white/[0.04] border border-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <i data-lucide="qr-code" class="w-4 h-4 text-gold"></i>
+            <span>Abrir QR Code do Perfil</span>
+          </button>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- MODAL DE COMPARTILHAMENTO & QR CODE DINÂMICO -->
+  <div
+    id="shareModal"
+    class="modal-backdrop fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/75 backdrop-blur-md p-4"
+    style="padding-bottom: max(1rem, env(safe-area-inset-bottom));"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="shareModalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-panel w-full max-w-sm rounded-3xl bg-[#11161D]/95 backdrop-blur-xl border border-white/15 p-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.14),0_24px_64px_rgba(0,0,0,0.85)]">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between gap-3 pb-3 border-b border-white/10">
+        <div class="min-w-0">
+          <h3 id="shareModalTitle" class="font-display italic font-bold text-xl uppercase tracking-wide text-white">
+            Compartilhar Perfil
+          </h3>
+          <p class="text-xs text-slate-400 truncate">Marcos André • @kikoloco02</p>
+        </div>
+        <button
+          id="closeShareBtn"
+          type="button"
+          aria-label="Fechar janela de compartilhamento"
+          class="min-w-[44px] min-h-[44px] rounded-xl bg-white/[0.06] border border-white/10 text-slate-300 hover:text-white hover:bg-white/10 active:scale-95 flex items-center justify-center transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- QR Code Dinâmico -->
+      <div class="mt-4 flex flex-col items-center">
+        <div class="relative p-3.5 rounded-2xl bg-white shadow-[0_10px_30px_rgba(245,184,0,0.2)]">
+          <div id="qrCodeContainer" class="w-[184px] h-[184px] flex items-center justify-center"></div>
+        </div>
+        <p class="mt-2.5 text-[11.5px] text-slate-400 text-center">
+          Aponte a câmera para acessar o bio site oficial
+        </p>
+      </div>
+
+      <!-- URL Preview -->
+      <div class="mt-4 flex items-center gap-2 rounded-xl bg-stadium/90 border border-white/10 px-3 py-2.5">
+        <i data-lucide="link-2" class="w-4 h-4 text-gold shrink-0"></i>
+        <span id="shareUrlText" class="text-xs text-slate-300 truncate flex-1 font-medium"></span>
+      </div>
+
+      <!-- Modal Actions (Touch-Friendly 52px+) -->
+      <div class="mt-4 grid grid-cols-1 gap-2.5">
+        <button
+          id="nativeShareBtn"
+          type="button"
+          class="min-h-[54px] w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gold to-gold-deep text-stadium font-bold text-sm shadow-[0_0_20px_rgba(245,184,0,0.28)] hover:brightness-105 active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        >
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Compartilhar Agora</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button
+            id="copyLinkBtn"
+            type="button"
+            class="min-h-[48px] inline-flex items-center justify-center gap-1.5 rounded-xl bg-white/[0.06] border border-white/10 text-white font-semibold text-xs hover:border-gold/50 hover:text-gold active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+          >
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span id="copyLinkLabel">Copiar Link</span>
+          </button>
+
+          <button
+            id="downloadQrBtn"
+            type="button"
+            class="min-h-[48px] inline-flex items-center justify-center gap-1.5 rounded-xl bg-white/[0.06] border border-white/10 text-white font-semibold text-xs hover:border-turf/60 hover:text-turf-bright active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+          >
+            <i data-lucide="download" class="w-4 h-4"></i>
+            <span>Baixar QR</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE FEEDBACK -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="toast-banner fixed left-1/2 z-[70] flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#11161D]/95 backdrop-blur-md border border-turf-bright/50 text-white text-xs font-semibold shadow-[0_12px_32px_rgba(0,0,0,0.72)] whitespace-nowrap"
+  >
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-turf-bright shrink-0"></i>
+    <span id="toastMessage">Link copiado!</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. FALLBACK DA FOTO DE PERFIL (K10 / MA)
+    // =========================================================================
+    function handleAvatarError(imgEl) {
+      imgEl.classList.add('hidden');
+      const fallback = document.getElementById('profileAvatarFallback');
+      if (fallback) {
+        fallback.classList.remove('hidden');
+        fallback.setAttribute('aria-hidden', 'false');
+      }
+    }
+
+    function handleMiniKikoError(imgEl) {
+      imgEl.classList.add('hidden');
+      const fallback = imgEl.parentElement?.querySelector('.pk-kiko-fallback');
+      if (fallback) fallback.classList.remove('hidden');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Inicializa ícones Lucide (Instagram e Threads usam SVG inline próprio)
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      // Ano dinâmico no rodapé
+      const yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // =========================================================================
+      // 2. SCROLL REVEAL (ENTRADA SUAVE ESCALONADA AO ROLAR NO CELULAR)
+      // =========================================================================
+      const revealItems = document.querySelectorAll('.reveal-item');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealItems.forEach((el) => el.classList.add('is-visible'));
+      } else {
+        const revealObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.06, rootMargin: '0px 0px -12px 0px' }
+        );
+
+        revealItems.forEach((el) => revealObserver.observe(el));
+
+        // Garante visibilidade imediata dos elementos já na dobra inicial
+        requestAnimationFrame(() => {
+          revealItems.forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.96) {
+              el.classList.add('is-visible');
+            }
+          });
+        });
+      }
+
+      // =========================================================================
+      // 3. CONTADOR ANIMADO (COUNT-UP 60FPS)
+      // =========================================================================
+      const counters = document.querySelectorAll('[data-countup]');
+
+      counters.forEach((el) => {
+        const target = parseFloat(el.getAttribute('data-countup') || '0');
+        const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        const suffix = el.getAttribute('data-suffix') || '';
+
+        if (prefersReducedMotion || isNaN(target)) {
+          el.textContent = target.toFixed(decimals) + suffix;
+          return;
+        }
+
+        const duration = 1200;
+        const startTime = performance.now();
+
+        function tick(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
+          el.textContent = (target * eased).toFixed(decimals) + suffix;
+          if (progress < 1) {
+            requestAnimationFrame(tick);
+          } else {
+            el.textContent = target.toFixed(decimals) + suffix;
+          }
+        }
+
+        requestAnimationFrame(tick);
+      });
+
+      // =========================================================================
+      // 4. EFEITO "EMBAIXADINHA / TOQUE NA BOLA" + PARTÍCULAS DOURADAS (60FPS)
+      // =========================================================================
+      let activeParticles = 0;
+      const MAX_PARTICLES = 36;
+
+      function spawnAthleticSparks(x, y, theme = 'gold', includeBalls = false) {
+        if (prefersReducedMotion) return;
+        const count = includeBalls ? 9 : 7;
+        const palette = theme === 'turf'
+          ? ['#22C55E', '#10B981', '#F5B800', '#FFFFFF']
+          : ['#F5B800', '#FDE047', '#EAB308', '#22C55E'];
+
+        for (let i = 0; i < count; i++) {
+          if (activeParticles >= MAX_PARTICLES) break;
+          activeParticles++;
+
+          const el = document.createElement('span');
+          el.className = 'tap-particle';
+
+          const isMiniBall = includeBalls && i < 2;
+          const angle = (-Math.PI / 2) + (Math.random() - 0.5) * 1.5;
+          const distance = 38 + Math.random() * 54;
+          const tx = Math.cos(angle) * distance;
+          const ty = Math.sin(angle) * distance - 12;
+          const dur = 540 + Math.random() * 260;
+          const rot = (Math.random() - 0.5) * 280;
+
+          el.style.left = `${x}px`;
+          el.style.top = `${y}px`;
+          el.style.setProperty('--tx', `${tx.toFixed(1)}px`);
+          el.style.setProperty('--ty', `${ty.toFixed(1)}px`);
+          el.style.setProperty('--rot', `${rot.toFixed(0)}deg`);
+          el.style.setProperty('--dur', `${dur.toFixed(0)}ms`);
+          el.style.setProperty('--sc', isMiniBall ? '1.05' : (0.8 + Math.random() * 0.5).toFixed(2));
+
+          if (isMiniBall) {
+            el.textContent = '⚽';
+            el.style.fontSize = '13px';
+            el.style.lineHeight = '1';
+          } else {
+            const size = 5 + Math.random() * 4;
+            const color = palette[i % palette.length];
+            el.style.width = `${size}px`;
+            el.style.height = `${size}px`;
+            el.style.borderRadius = i % 3 === 0 ? '2px' : '9999px';
+            el.style.backgroundColor = color;
+            el.style.boxShadow = `0 0 8px ${color}`;
+          }
+
+          document.body.appendChild(el);
+          setTimeout(() => {
+            el.remove();
+            activeParticles = Math.max(0, activeParticles - 1);
+          }, dur + 40);
+        }
+      }
+
+      // Embaixadinha interativa na bola da foto de perfil
+      const juggleBallBtn = document.getElementById('juggleBallBtn');
+      let juggleCount = 0;
+      let juggleResetTimer = null;
+
+      juggleBallBtn?.addEventListener('click', (e) => {
+        const rect = juggleBallBtn.getBoundingClientRect();
+        const cx = e.clientX || rect.left + rect.width / 2;
+        const cy = e.clientY || rect.top + rect.height / 2;
+
+        juggleCount++;
+        clearTimeout(juggleResetTimer);
+        juggleResetTimer = setTimeout(() => {
+          juggleCount = 0;
+        }, 4500);
+
+        // Reinicia animação de quique/chute
+        juggleBallBtn.classList.remove('ball-kicked');
+        void juggleBallBtn.offsetWidth;
+        juggleBallBtn.classList.add('ball-kicked');
+        setTimeout(() => juggleBallBtn.classList.remove('ball-kicked'), 480);
+
+        spawnAthleticSparks(cx, cy, 'gold', true);
+
+        if (juggleCount === 1) {
+          showToast('⚽ Embaixadinha! Toque de novo');
+        } else {
+          showToast(`⚽ Embaixadinha x${juggleCount}! Camisa 10`);
+        }
+      });
+
+      // Micro-faíscas douradas/verdes ao tocar nos botões principais e modalidades
+      document.querySelectorAll('[data-spark]').forEach((el) => {
+        el.addEventListener('pointerdown', (e) => {
+          const theme = el.getAttribute('data-spark') || 'gold';
+          spawnAthleticSparks(e.clientX, e.clientY, theme, false);
+        }, { passive: true });
+      });
+
+      // =========================================================================
+      // 4B. BOLA DE FUTEBOL INTERATIVA AO TOCAR/CLICAR EM QUALQUER LUGAR DA TELA
+      // =========================================================================
+      let activeClickBalls = 0;
+      const MAX_CLICK_BALLS = 14;
+
+      function spawnClickFootball(x, y) {
+        if (prefersReducedMotion || activeClickBalls >= MAX_CLICK_BALLS) return;
+        activeClickBalls++;
+
+        const driftEnd = (Math.random() - 0.5) * 64; // variação horizontal suave (-32px a +32px)
+        const rotDir = driftEnd >= 0 ? 360 : -360;
+
+        // Micro-brilho dourado no ponto exato do toque
+        const glow = document.createElement('span');
+        glow.className = 'click-glow-fx';
+        glow.setAttribute('aria-hidden', 'true');
+        glow.style.left = `${x}px`;
+        glow.style.top = `${y}px`;
+        document.body.appendChild(glow);
+
+        const cleanupGlow = () => glow.remove();
+        glow.addEventListener('animationend', cleanupGlow, { once: true });
+        setTimeout(cleanupGlow, 600);
+
+        // Bola de futebol subindo com quique e rotação 360deg
+        const ball = document.createElement('span');
+        ball.className = 'click-ball-fx';
+        ball.setAttribute('aria-hidden', 'true');
+        ball.textContent = '⚽';
+        ball.style.left = `${x}px`;
+        ball.style.top = `${y}px`;
+        ball.style.setProperty('--bx-mid', `${(driftEnd * 0.42).toFixed(1)}px`);
+        ball.style.setProperty('--bx-peak', `${(driftEnd * 0.78).toFixed(1)}px`);
+        ball.style.setProperty('--bx-end', `${driftEnd.toFixed(1)}px`);
+        ball.style.setProperty('--brot', `${rotDir}deg`);
+        document.body.appendChild(ball);
+
+        let cleaned = false;
+        const cleanupBall = () => {
+          if (cleaned) return;
+          cleaned = true;
+          ball.remove();
+          activeClickBalls = Math.max(0, activeClickBalls - 1);
+        };
+        ball.addEventListener('animationend', cleanupBall, { once: true });
+        setTimeout(cleanupBall, 880);
+      }
+
+      document.addEventListener('click', (e) => {
+        // Ignora acionamentos via teclado sem coordenadas reais de toque/clique
+        if (e.clientX === 0 && e.clientY === 0) return;
+        spawnClickFootball(e.clientX, e.clientY);
+      });
+
+      // =========================================================================
+      // 4C. MINI GAME KIKO! — SIMULADOR DE PÊNALTIS (GOLEIRO SEMPRE PERDE)
+      // =========================================================================
+
+      const pkScoreKikoEl = document.getElementById('pkScoreKiko');
+      const pkSpeechBubble = document.getElementById('pkSpeechBubble');
+      const pkSpeechText = document.getElementById('pkSpeechText');
+      const pkGoalFrame = document.getElementById('pkGoalFrame');
+      const pkKeeper = document.getElementById('pkKeeper');
+      const pkKeeperFace = document.getElementById('pkKeeperFace');
+      const pkBall = document.getElementById('pkBall');
+      const pkKiko = document.getElementById('pkKiko');
+      const pkGoalBanner = document.getElementById('pkGoalBanner');
+      const pkConfettiLayer = document.getElementById('pkConfettiLayer');
+      const pkResetBtn = document.getElementById('pkResetBtn');
+      const pkShotButtons = Array.from(document.querySelectorAll('[data-pk-shot]'));
+
+      const PRE_SHOT_QUOTES = [
+        'Escolhe o canto aí, gentalha!',
+        'Olha a bola quadrada...',
+        'Prepara o goleiro que lá vem bomba!'
+      ];
+
+      const GOAL_QUOTES_CHAVES = [
+        'Você que chora dessa vez!',
+        'Cadê o Seu Barriga pra pegar o teu aluguel?',
+        'Gentalha, gentalha! Golaço do Kiko!',
+        'Essa bola não é quadrada, é na gaveta!',
+        'Foi sem querer querendo... só que não! ⚽🔥',
+        'Chama a Dona Florinda que o goleiro tá chorando!',
+        'Olé olé olá, o Kiko chegou pra derrubar!',
+        'Não se misture com essa gentalha... bate outro!'
+      ];
+
+      let pkGoals = 0;
+      let pkIsShooting = false;
+      let pkPreQuoteIndex = 0;
+      let pkLastGoalQuoteIndex = -1;
+      let pkTimers = [];
+
+      function clearPkTimers() {
+        pkTimers.forEach((id) => clearTimeout(id));
+        pkTimers = [];
+      }
+
+      function setPkSpeech(text, isGoal = false) {
+        if (!pkSpeechText || !pkSpeechBubble) return;
+        pkSpeechText.textContent = `"${text}"`;
+        pkSpeechBubble.classList.remove('pk-bubble-pop');
+        void pkSpeechBubble.offsetWidth;
+        pkSpeechBubble.classList.add('pk-bubble-pop');
+
+        if (isGoal) {
+          pkSpeechBubble.classList.add('border-gold', 'bg-[#121720]');
+          pkSpeechText.classList.add('text-gold-light');
+          pkSpeechText.classList.remove('text-white');
+        } else {
+          pkSpeechBubble.classList.remove('border-gold', 'bg-[#121720]');
+          pkSpeechText.classList.remove('text-gold-light');
+          pkSpeechText.classList.add('text-white');
+        }
+      }
+
+      function pickNonRepeatingGoalQuote() {
+        let idx = Math.floor(Math.random() * GOAL_QUOTES_CHAVES.length);
+        if (idx === pkLastGoalQuoteIndex) {
+          idx = (idx + 1) % GOAL_QUOTES_CHAVES.length;
+        }
+        pkLastGoalQuoteIndex = idx;
+        return GOAL_QUOTES_CHAVES[idx];
+      }
+
+      function spawnPkConfetti() {
+        if (!pkConfettiLayer || prefersReducedMotion) return;
+        const colors = ['#F5B800', '#FDE047', '#22C55E', '#FFFFFF', '#EAB308'];
+        const count = 20;
+
+        for (let i = 0; i < count; i++) {
+          const piece = document.createElement('span');
+          piece.className = 'pk-confetti-piece';
+          const angle = Math.random() * Math.PI * 2;
+          const dist = 42 + Math.random() * 98;
+          const cx = Math.cos(angle) * dist;
+          const cy = Math.sin(angle) * dist - 26;
+          const rot = (Math.random() - 0.5) * 420;
+          const dur = 640 + Math.random() * 340;
+          const color = colors[i % colors.length];
+
+          piece.style.left = '50%';
+          piece.style.top = '44%';
+          piece.style.width = `${5 + Math.random() * 5}px`;
+          piece.style.height = `${5 + Math.random() * 4}px`;
+          piece.style.borderRadius = i % 2 === 0 ? '9999px' : '2px';
+          piece.style.backgroundColor = color;
+          piece.style.boxShadow = `0 0 8px ${color}`;
+          piece.style.setProperty('--cx', `${cx.toFixed(1)}px`);
+          piece.style.setProperty('--cy', `${cy.toFixed(1)}px`);
+          piece.style.setProperty('--cr', `${rot.toFixed(0)}deg`);
+          piece.style.setProperty('--cd', `${dur.toFixed(0)}ms`);
+
+          pkConfettiLayer.appendChild(piece);
+          setTimeout(() => piece.remove(), dur + 50);
+        }
+      }
+
+      function resetPenaltyRound() {
+        clearPkTimers();
+        pkIsShooting = false;
+
+        pkGoalBanner?.classList.remove('is-visible');
+        pkGoalFrame?.classList.remove('is-shaking');
+        pkKiko?.classList.remove('is-kicking');
+        pkBall?.classList.remove('shoot-left', 'shoot-right', 'shoot-center');
+
+        if (pkKeeper) {
+          pkKeeper.classList.remove('dive-left', 'dive-right');
+          pkKeeper.classList.add('is-idle');
+        }
+        if (pkKeeperFace) {
+          pkKeeperFace.textContent = '😠';
+        }
+
+        pkShotButtons.forEach((btn) => {
+          btn.disabled = false;
+          btn.classList.remove('opacity-50', 'pointer-events-none');
+        });
+        pkResetBtn?.classList.add('hidden');
+
+        pkPreQuoteIndex = (pkPreQuoteIndex + 1) % PRE_SHOT_QUOTES.length;
+        setPkSpeech(PRE_SHOT_QUOTES[pkPreQuoteIndex], false);
+      }
+
+      function takePenaltyShot(direction) {
+        if (pkIsShooting) return;
+        pkIsShooting = true;
+        clearPkTimers();
+
+        // Bloqueia cliques duplicados durante o chute
+        pkShotButtons.forEach((btn) => {
+          btn.disabled = true;
+          btn.classList.add('opacity-50', 'pointer-events-none');
+        });
+
+        // 1. Kiko corre e bate na bola
+        pkKiko?.classList.remove('is-kicking');
+        void pkKiko?.offsetWidth;
+        pkKiko?.classList.add('is-kicking');
+
+        // 2. Lógica infalível: o goleiro SEMPRE pula para o lado errado
+        let keeperDiveClass = 'dive-right';
+        if (direction === 'left') {
+          keeperDiveClass = 'dive-right';
+        } else if (direction === 'right') {
+          keeperDiveClass = 'dive-left';
+        } else {
+          keeperDiveClass = Math.random() < 0.5 ? 'dive-left' : 'dive-right';
+        }
+
+        // 3. Dispara bola e salto desesperado do goleiro
+        const launchTimer = setTimeout(() => {
+          if (pkBall) {
+            pkBall.classList.remove('shoot-left', 'shoot-right', 'shoot-center');
+            void pkBall.offsetWidth;
+            pkBall.classList.add(`shoot-${direction}`);
+          }
+
+          if (pkKeeper) {
+            pkKeeper.classList.remove('is-idle', 'dive-left', 'dive-right');
+            pkKeeper.classList.add(keeperDiveClass);
+          }
+        }, 120);
+        pkTimers.push(launchTimer);
+
+        // 4. Impacto na rede + GOOOOL DO KIKO!
+        const impactDelay = direction === 'center' ? 580 : 450;
+        const goalTimer = setTimeout(() => {
+          pkGoals++;
+          if (pkScoreKikoEl) {
+            pkScoreKikoEl.textContent = String(pkGoals);
+            pkScoreKikoEl.classList.remove('pk-score-pulse');
+            void pkScoreKikoEl.offsetWidth;
+            pkScoreKikoEl.classList.add('pk-score-pulse');
+          }
+
+          if (pkKeeperFace) {
+            pkKeeperFace.textContent = Math.random() < 0.5 ? '😵' : '😅';
+          }
+
+          pkGoalFrame?.classList.remove('is-shaking');
+          void pkGoalFrame?.offsetWidth;
+          pkGoalFrame?.classList.add('is-shaking');
+
+          pkGoalBanner?.classList.add('is-visible');
+          pkResetBtn?.classList.remove('hidden');
+
+          setPkSpeech(pickNonRepeatingGoalQuote(), true);
+          spawnPkConfetti();
+        }, impactDelay);
+        pkTimers.push(goalTimer);
+
+        // 5. Retorno automático suave após ~1,8s da comemoração
+        const resetTimer = setTimeout(() => {
+          resetPenaltyRound();
+        }, impactDelay + 1850);
+        pkTimers.push(resetTimer);
+      }
+
+      pkShotButtons.forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const dir = btn.getAttribute('data-pk-shot');
+          if (dir === 'left' || dir === 'center' || dir === 'right') {
+            takePenaltyShot(dir);
+          }
+        });
+      });
+
+      pkResetBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        resetPenaltyRound();
+      });
+
+      // =========================================================================
+      // 5. MODAL DE COMPARTILHAMENTO + QR CODE DINÂMICO + DOWNLOAD PNG
+      // =========================================================================
+      const shareModal = document.getElementById('shareModal');
+      const openShareBtn = document.getElementById('openShareBtn');
+      const footerShareBtn = document.getElementById('footerShareBtn');
+      const closeShareBtn = document.getElementById('closeShareBtn');
+      const shareUrlText = document.getElementById('shareUrlText');
+      const qrCodeContainer = document.getElementById('qrCodeContainer');
+      const copyLinkBtn = document.getElementById('copyLinkBtn');
+      const copyLinkLabel = document.getElementById('copyLinkLabel');
+      const nativeShareBtn = document.getElementById('nativeShareBtn');
+      const downloadQrBtn = document.getElementById('downloadQrBtn');
+      const toastBanner = document.getElementById('toastBanner');
+      const toastMessage = document.getElementById('toastMessage');
+
+      const pageUrl = window.location.href;
+      let toastTimer = null;
+      let qrGenerated = false;
+      let currentQrInstance = null;
+
+      function showToast(msg) {
+        if (!toastBanner || !toastMessage) return;
+        toastMessage.textContent = msg;
+        toastBanner.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.remove('is-visible');
+        }, 2500);
+      }
+
+      function renderQrCode() {
+        if (qrGenerated || !qrCodeContainer) return;
+
+        if (typeof window.qrcode === 'function') {
+          try {
+            const qr = window.qrcode(0, 'M');
+            qr.addData(pageUrl);
+            qr.make();
+            currentQrInstance = qr;
+
+            const moduleCount = qr.getModuleCount();
+            const cellSize = 6;
+            const margin = 2;
+            const size = (moduleCount + margin * 2) * cellSize;
+
+            let rects = '';
+            for (let r = 0; r < moduleCount; r++) {
+              for (let c = 0; c < moduleCount; c++) {
+                if (qr.isDark(r, c)) {
+                  const x = (c + margin) * cellSize;
+                  const y = (r + margin) * cellSize;
+                  rects += `<rect x="${x}" y="${y}" width="${cellSize}" height="${cellSize}" rx="1.2" fill="#090C10"/>`;
+                }
+              }
+            }
+
+            qrCodeContainer.innerHTML = `
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" class="w-full h-full" role="img" aria-label="QR Code do perfil de Marcos André">
+                <rect width="${size}" height="${size}" fill="#FFFFFF"/>
+                ${rects}
+              </svg>
+            `;
+            qrGenerated = true;
+            return;
+          } catch (err) {
+            // Fallback abaixo
+          }
+        }
+
+        const fallbackImg = document.createElement('img');
+        fallbackImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=6&color=090C10&bgcolor=FFFFFF&data=${encodeURIComponent(pageUrl)}`;
+        fallbackImg.alt = 'QR Code do perfil de Marcos André';
+        fallbackImg.className = 'w-full h-full object-contain rounded-lg';
+        fallbackImg.referrerPolicy = 'no-referrer';
+        qrCodeContainer.innerHTML = '';
+        qrCodeContainer.appendChild(fallbackImg);
+        qrGenerated = true;
+      }
+
+      function openModal() {
+        if (!shareModal) return;
+        if (shareUrlText) {
+          shareUrlText.textContent = pageUrl;
+        }
+        renderQrCode();
+        shareModal.classList.add('is-open');
+        shareModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeShareBtn?.focus();
+      }
+
+      function closeModal() {
+        if (!shareModal) return;
+        shareModal.classList.remove('is-open');
+        shareModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      async function copyPageLink() {
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(pageUrl);
+          } else {
+            throw new Error('Clipboard fallback');
+          }
+        } catch {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = pageUrl;
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.focus();
+          tempInput.select();
+          document.execCommand('copy');
+          document.body.removeChild(tempInput);
+        }
+
+        if (copyLinkLabel) {
+          copyLinkLabel.textContent = 'Copiado!';
+          setTimeout(() => {
+            copyLinkLabel.textContent = 'Copiar Link';
+          }, 2200);
+        }
+        showToast('Link do perfil copiado!');
+      }
+
+      async function triggerNativeShare() {
+        const shareData = {
+          title: 'Marcos André (@kikoloco02) — Camisa 10',
+          text: 'Confira o bio site oficial de Marcos André (@kikoloco02) — Atleta Profissional de Futebol.',
+          url: pageUrl
+        };
+
+        if (navigator.share) {
+          try {
+            await navigator.share(shareData);
+            showToast('Perfil compartilhado!');
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+        await copyPageLink();
+      }
+
+      function downloadQrPng() {
+        if (!currentQrInstance) {
+          showToast('Use Copiar Link para compartilhar.');
+          return;
+        }
+        const moduleCount = currentQrInstance.getModuleCount();
+        const scale = 12;
+        const margin = 4;
+        const qrSize = (moduleCount + margin * 2) * scale;
+        const canvas = document.createElement('canvas');
+        canvas.width = qrSize;
+        canvas.height = qrSize + 56;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.fillStyle = '#090C10';
+        for (let r = 0; r < moduleCount; r++) {
+          for (let c = 0; c < moduleCount; c++) {
+            if (currentQrInstance.isDark(r, c)) {
+              ctx.fillRect((c + margin) * scale, (r + margin) * scale, scale, scale);
+            }
+          }
+        }
+
+        ctx.fillStyle = '#090C10';
+        ctx.fillRect(0, qrSize, canvas.width, 56);
+        ctx.fillStyle = '#F5B800';
+        ctx.font = 'bold 20px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('MARCOS ANDRÉ • @KIKOLOCO02', canvas.width / 2, qrSize + 28);
+
+        const link = document.createElement('a');
+        link.download = 'marcos-andre-kikoloco02-qrcode.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+        showToast('QR Code baixado!');
+      }
+
+      openShareBtn?.addEventListener('click', openModal);
+      footerShareBtn?.addEventListener('click', openModal);
+      closeShareBtn?.addEventListener('click', closeModal);
+      copyLinkBtn?.addEventListener('click', copyPageLink);
+      nativeShareBtn?.addEventListener('click', triggerNativeShare);
+      downloadQrBtn?.addEventListener('click', downloadQrPng);
+
+      shareModal?.addEventListener('click', (e) => {
+        if (e.target === shareModal) closeModal();
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && shareModal?.classList.contains('is-open')) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

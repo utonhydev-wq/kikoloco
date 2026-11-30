@@ -1,0 +1,6 @@
+{
+  "name": "Marcos André (@kikoloco02) — Bio Oficial",
+  "description": "Bio site oficial de Marcos André (Kiko / @kikoloco02), atleta profissional de futebol — Campo, Fut7, Futsal e Várzea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
