@@ -88,9 +88,13 @@
       background-color: var(--bg-stadium);
       color: #FFFFFF;
       font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-      overflow-x: hidden;
-      max-width: 100%;
-      overscroll-behavior-y: none;
+      overflow-y: auto;
+      overflow-x: clip;
+      min-height: 100dvh;
+      height: auto;
+      -webkit-overflow-scrolling: touch;
+      touch-action: pan-y;
+      margin: 0;
     }
 
     /* Safe Area Wrapper for iPhone Notch & Android Navigation Bar */
@@ -457,8 +461,13 @@
     /* =========================================================================
        MINI GAME KIKO! — ESTILOS & ANIMAÇÕES 60FPS (TRANSFORM + OPACITY ONLY)
        ========================================================================= */
+    #miniGameKiko,
+    .pk-pitch {
+      touch-action: pan-y;
+    }
+
     .pk-btn {
-      touch-action: manipulation;
+      touch-action: pan-y;
       -webkit-user-select: none;
       user-select: none;
     }
@@ -494,7 +503,7 @@
     }
 
     .pk-target {
-      touch-action: manipulation;
+      touch-action: pan-y;
       animation: pkTargetPulse 2s ease-in-out infinite;
       will-change: transform, opacity;
     }
@@ -679,11 +688,11 @@
     }
   </style>
 </head>
-<body ontouchstart="" class="stadium-backdrop min-h-screen antialiased selection:bg-gold/30 selection:text-white">
+<body class="stadium-backdrop min-h-[100dvh] antialiased selection:bg-gold/30 selection:text-white">
 
   <!-- AMBIENT STADIUM LAYER: Tactical Pitch SVG + Discreet Floating Footballs -->
   <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
-    <div class="absolute inset-0 turf-stripes"></div>
+    <div class="absolute inset-0 turf-stripes pointer-events-none"></div>
 
     <!-- Tactical Football Pitch Blueprint SVG -->
     <svg
@@ -744,7 +753,7 @@
   </div>
 
   <!-- MAIN BIO CONTAINER (Mobile-First max-w-md, Safe Areas para iPhone & Android) -->
-  <div class="safe-viewport relative z-10 min-h-screen flex flex-col items-center justify-start sm:py-8">
+  <div class="safe-viewport relative z-10 min-h-[100dvh] flex flex-col items-center justify-start sm:py-8">
     <main class="w-full max-w-md mx-auto flex flex-col gap-5 sm:bg-white/[0.03] sm:backdrop-blur-xl sm:border sm:border-white/10 sm:rounded-[30px] sm:p-6 sm:shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_28px_80px_rgba(0,0,0,0.68)]">
 
       <!-- 1. BARRA SUPERIOR DISCRETA -->
@@ -1071,16 +1080,16 @@
           <!-- Trave Branca com Rede Estilizada -->
           <div
             id="pkGoalFrame"
-            class="pk-goal-frame absolute top-3 left-1/2 -translate-x-1/2 w-[82%] max-w-[290px] h-[74px] rounded-t-lg border-t-[4px] border-x-[4px] border-white/95 bg-black/25 shadow-[0_6px_18px_rgba(0,0,0,0.45)] overflow-visible z-10"
+            class="pk-goal-frame pointer-events-none absolute top-3 left-1/2 -translate-x-1/2 w-[82%] max-w-[290px] h-[74px] rounded-t-lg border-t-[4px] border-x-[4px] border-white/95 bg-black/25 shadow-[0_6px_18px_rgba(0,0,0,0.45)] overflow-visible z-10"
           >
-            <div class="pk-goal-net absolute inset-0 rounded-t-sm"></div>
+            <div class="pk-goal-net pointer-events-none absolute inset-0 rounded-t-sm"></div>
 
             <!-- 3 Alvos Pulsantes Clicáveis Dentro do Gol -->
             <button
               type="button"
               data-pk-shot="left"
               aria-label="Chutar no canto esquerdo"
-              class="pk-target absolute top-1.5 left-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+              class="pk-target pointer-events-auto absolute top-1.5 left-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
             >
               <span class="w-2.5 h-2.5 rounded-full bg-gold shadow-[0_0_10px_#F5B800]"></span>
             </button>
@@ -1089,7 +1098,7 @@
               type="button"
               data-pk-shot="center"
               aria-label="Bater de cavadinha no meio"
-              class="pk-target absolute top-1 left-1/2 -translate-x-1/2 w-11 h-11 rounded-full border-2 border-dashed border-turf-bright bg-turf/15 hover:bg-turf/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
+              class="pk-target pointer-events-auto absolute top-1 left-1/2 -translate-x-1/2 w-11 h-11 rounded-full border-2 border-dashed border-turf-bright bg-turf/15 hover:bg-turf/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-turf"
               style="animation-delay: 250ms;"
             >
               <span class="w-2.5 h-2.5 rounded-full bg-turf-bright shadow-[0_0_10px_#22C55E]"></span>
@@ -1099,7 +1108,7 @@
               type="button"
               data-pk-shot="right"
               aria-label="Chutar no canto direito"
-              class="pk-target absolute top-1.5 right-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+              class="pk-target pointer-events-auto absolute top-1.5 right-2 w-11 h-11 rounded-full border-2 border-dashed border-gold bg-gold/15 hover:bg-gold/30 flex items-center justify-center z-20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
               style="animation-delay: 500ms;"
             >
               <span class="w-2.5 h-2.5 rounded-full bg-gold shadow-[0_0_10px_#F5B800]"></span>
@@ -1348,7 +1357,7 @@
   <!-- MODAL DE COMPARTILHAMENTO & QR CODE DINÂMICO -->
   <div
     id="shareModal"
-    class="modal-backdrop fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/75 backdrop-blur-md p-4"
+    class="modal-backdrop hidden pointer-events-none fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/75 backdrop-blur-md p-4"
     style="padding-bottom: max(1rem, env(safe-area-inset-bottom));"
     role="dialog"
     aria-modal="true"
@@ -1623,12 +1632,13 @@
         }
       });
 
-      // Micro-faíscas douradas/verdes ao tocar nos botões principais e modalidades
+      // Micro-faíscas douradas/verdes apenas no click real (nunca durante rolagem/touchmove)
       document.querySelectorAll('[data-spark]').forEach((el) => {
-        el.addEventListener('pointerdown', (e) => {
+        el.addEventListener('click', (e) => {
+          if (e.clientX === 0 && e.clientY === 0) return;
           const theme = el.getAttribute('data-spark') || 'gold';
           spawnAthleticSparks(e.clientX, e.clientY, theme, false);
-        }, { passive: true });
+        });
       });
 
       // =========================================================================
@@ -1988,23 +1998,33 @@
         qrGenerated = true;
       }
 
+      let modalCloseTimer = null;
+
       function openModal() {
         if (!shareModal) return;
+        clearTimeout(modalCloseTimer);
         if (shareUrlText) {
           shareUrlText.textContent = pageUrl;
         }
         renderQrCode();
+        shareModal.classList.remove('hidden', 'pointer-events-none');
+        void shareModal.offsetWidth;
         shareModal.classList.add('is-open');
         shareModal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
         closeShareBtn?.focus();
       }
 
       function closeModal() {
         if (!shareModal) return;
         shareModal.classList.remove('is-open');
+        shareModal.classList.add('pointer-events-none');
         shareModal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
+        clearTimeout(modalCloseTimer);
+        modalCloseTimer = setTimeout(() => {
+          if (!shareModal.classList.contains('is-open')) {
+            shareModal.classList.add('hidden');
+          }
+        }, 240);
       }
 
       async function copyPageLink() {
