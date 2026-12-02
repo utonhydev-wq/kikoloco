@@ -856,8 +856,44 @@
           <span class="text-slate-200">"Kiko"</span>
         </p>
 
+        <!-- Selo / Card Premium da Loja Oficial: KIKOLOCO VARIEDADES -->
+        <a
+          href="https://www.instagram.com/kikoloco_variedades/"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-spark="gold"
+          aria-label="Instagram da loja KIKOLOCO VARIEDADES"
+          class="glass-card glass-card-hover group mt-3 inline-flex items-center gap-2.5 pl-2 pr-3 py-1.5 rounded-2xl border border-gold/35 hover:border-gold/70 hover:shadow-[0_6px_22px_rgba(245,184,0,0.18)] active:scale-[0.97] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+        >
+          <span class="relative w-8 h-8 rounded-xl bg-[#090C10] border border-gold/40 p-0.5 flex items-center justify-center overflow-hidden shrink-0">
+            <img
+              src="https://i.postimg.cc/prcfmSnZ/logo.jpg"
+              alt="Logo KIKOLOCO VARIEDADES"
+              width="32"
+              height="32"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+              referrerpolicy="no-referrer"
+              class="w-full h-full object-contain rounded-[8px]"
+              onerror="handleStoreLogoError(this)"
+            />
+            <span class="store-logo-fallback hidden font-display italic font-extrabold text-xs leading-none text-gold" aria-hidden="true">KV</span>
+          </span>
+          <span class="font-display font-bold text-[15px] tracking-[0.08em] uppercase text-white group-hover:text-gold-light transition-colors whitespace-nowrap leading-none">
+            KIKOLOCO VARIEDADES
+          </span>
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-gradient-to-br from-[#F58529]/25 via-[#DD2A7B]/20 to-[#F5B800]/25 border border-gold/35 text-[#F5B800] shrink-0 group-hover:scale-105 transition-transform" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </span>
+        </a>
+
         <!-- Badge de Destaque (Glass + Shimmer Metálico) -->
-        <div class="glass-card shimmer-surface shimmer-badge mt-3.5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-gold/35">
+        <div class="glass-card shimmer-surface shimmer-badge mt-2.5 inline-flex items-center gap-2 px-4 py-1.5 rounded-full border-gold/35">
           <span class="inline-flex text-sm leading-none" aria-hidden="true">⚽</span>
           <span class="font-display font-bold text-sm tracking-[0.12em] text-gold-light uppercase">
             Camisa 10 <span class="text-slate-500 mx-1">•</span> Atleta Profissional
@@ -958,10 +994,10 @@
           </div>
           <div class="flex-1 min-w-0">
             <span class="block font-display font-bold text-[20px] leading-tight tracking-wide text-white truncate">
-              WhatsApp <span class="text-[#25D366] font-semibold">• (81) 99179-0664</span>
+              WhatsApp 1 <span class="text-[#25D366] font-semibold">• (81) 99179-0664</span>
             </span>
             <span class="block text-[12px] text-slate-300/80 leading-snug mt-0.5 truncate">
-              Atendimento direto para jogos, X1 e marcas
+              Atendimento direto para jogos, X1 e marcas.
             </span>
           </div>
           <i data-lucide="arrow-up-right" class="arrow-shift w-5 h-5 text-slate-400 group-hover:text-[#25D366] shrink-0"></i>
@@ -983,7 +1019,7 @@
               WhatsApp 2 <span class="text-[#25D366] font-semibold">• (81) 99657-7184</span>
             </span>
             <span class="block text-[12px] text-slate-300/80 leading-snug mt-0.5 truncate">
-              Contato alternativo para jogos, X1 e parcerias
+              Contato alternativo para jogos, X1 e parcerias.
             </span>
           </div>
           <i data-lucide="arrow-up-right" class="arrow-shift w-5 h-5 text-slate-400 group-hover:text-[#25D366] shrink-0"></i>
@@ -1507,6 +1543,12 @@
     function handleMiniKikoError(imgEl) {
       imgEl.classList.add('hidden');
       const fallback = imgEl.parentElement?.querySelector('.pk-kiko-fallback');
+      if (fallback) fallback.classList.remove('hidden');
+    }
+
+    function handleStoreLogoError(imgEl) {
+      imgEl.classList.add('hidden');
+      const fallback = imgEl.parentElement?.querySelector('.store-logo-fallback');
       if (fallback) fallback.classList.remove('hidden');
     }
 
